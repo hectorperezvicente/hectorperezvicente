@@ -23,6 +23,8 @@ En **UVigo Aerotech** conecté mi entorno de agentes orquestados a WordPress y E
 
 Estoy empezando a ayudar a organizaciones con esto: primero un diagnóstico breve de dónde se pierde el tiempo, después la primera automatización a precio fijo.
 
+Mi norte es el rol de Forward Deployed Engineer, con especialidad en sistemas multiagente que resuelven problemas reales.
+
 ---
 
 ### Currently
